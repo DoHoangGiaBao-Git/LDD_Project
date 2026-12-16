@@ -8,3 +8,8 @@
 .tmp_versions/
 tests/test_basic
 tests/test_stress
+
+# Keep only the report PDF and LaTeX source in version control.
+Report/*
+!Report/LDD_Project.pdf
+!Report/LDD_Project.tex
